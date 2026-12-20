@@ -1,0 +1,5 @@
+allowBuilds:
+  /?: true
+  bcrypt@5.1.1: true
+  bcrypt@5.1.1,: true
+  sharp@0.34.5: true
